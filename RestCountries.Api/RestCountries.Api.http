@@ -1,0 +1,6 @@
+@RestCountries.Api_HostAddress = http://localhost:5181
+
+GET {{RestCountries.Api_HostAddress}}/api/restcountries // /weatherforecast/
+Accept: application/json
+
+###
