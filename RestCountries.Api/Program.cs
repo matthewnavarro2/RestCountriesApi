@@ -11,7 +11,7 @@ builder.Services.AddHttpClient<ICountryService, CountryService>(client =>
 {
     client.BaseAddress = new Uri("https://restcountries.com/v3.1/");
 });
-
+builder.Services.AddScoped<ICountryQueryService, CountryQueryService>();
 
 var app = builder.Build();
 
@@ -21,7 +21,7 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
+// app.UseHttpsRedirection(); removed for docker
 
 app.UseAuthorization();
 
