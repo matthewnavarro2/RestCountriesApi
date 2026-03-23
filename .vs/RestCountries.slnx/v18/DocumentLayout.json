@@ -3,20 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\controllers\\restcountriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\controllers\\restcountriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\controllers\\countryquerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\controllers\\countryquerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\services\\countryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\services\\countryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\services\\countryqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\services\\countryqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\controllers\\restcountriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\controllers\\restcountriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\restcountries.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\restcountries.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\services\\icountryqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\services\\icountryqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\services\\icountryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\services\\icountryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\services\\countryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\services\\countryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -29,18 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{2C189CD5-EEF2-F39E-7D67-A12F5ECC3C3E}|RestCountries.Test\\RestCountries.Test.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.test\\restcountriesapifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2C189CD5-EEF2-F39E-7D67-A12F5ECC3C3E}|RestCountries.Test\\RestCountries.Test.csproj|solutionrelative:restcountries.test\\restcountriesapifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\services\\icountryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\services\\icountryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|c:\\users\\matthew\\source\\repos\\restcountries\\restcountries.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A2307E2-8D7D-640D-F75F-6C6FA1DFAC69}|RestCountries.Api\\RestCountries.Api.csproj|solutionrelative:restcountries.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,41 +54,82 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "RestCountries.Api.http",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\RestCountries.Api.http",
-              "RelativeDocumentMoniker": "RestCountries.Api\\RestCountries.Api.http",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\RestCountries.Api.http",
-              "RelativeToolTip": "RestCountries.Api\\RestCountries.Api.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-03-13T03:57:45.277Z"
+              "DocumentIndex": 0,
+              "Title": "CountryQueryController.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\CountryQueryController.cs",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Controllers\\CountryQueryController.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\CountryQueryController.cs",
+              "RelativeToolTip": "RestCountries.Api\\Controllers\\CountryQueryController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:23:15.514Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "CountryQueryService.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\CountryQueryService.cs",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Services\\CountryQueryService.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\CountryQueryService.cs",
+              "RelativeToolTip": "RestCountries.Api\\Services\\CountryQueryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:32:06.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICountryQueryService.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\ICountryQueryService.cs",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Services\\ICountryQueryService.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\ICountryQueryService.cs",
+              "RelativeToolTip": "RestCountries.Api\\Services\\ICountryQueryService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:30:51.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Dockerfile",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Dockerfile",
+              "RelativeToolTip": "RestCountries.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-22T17:01:07.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Program.cs",
               "RelativeDocumentMoniker": "RestCountries.Api\\Program.cs",
               "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Program.cs",
               "RelativeToolTip": "RestCountries.Api\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T03:27:00.226Z"
+              "WhenOpened": "2026-03-11T03:27:00.226Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "RestCountriesController.cs",
               "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\RestCountriesController.cs",
               "RelativeDocumentMoniker": "RestCountries.Api\\Controllers\\RestCountriesController.cs",
               "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\RestCountriesController.cs",
               "RelativeToolTip": "RestCountries.Api\\Controllers\\RestCountriesController.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAgwCkAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB8AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T02:22:40.352Z",
               "EditorCaption": ""
@@ -92,6 +137,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "CountryService.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\CountryService.cs",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Services\\CountryService.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\CountryService.cs",
+              "RelativeToolTip": "RestCountries.Api\\Services\\CountryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:40:35.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Models\\Country.cs",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Models\\Country.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Models\\Country.cs",
+              "RelativeToolTip": "RestCountries.Api\\Models\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:36:43.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICountryService.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\ICountryService.cs",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Services\\ICountryService.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\ICountryService.cs",
+              "RelativeToolTip": "RestCountries.Api\\Services\\ICountryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:38:50.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "RestCountriesApiFactory.cs",
               "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Test\\RestCountriesApiFactory.cs",
               "RelativeDocumentMoniker": "RestCountries.Test\\RestCountriesApiFactory.cs",
@@ -103,44 +187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CountryService.cs",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\CountryService.cs",
-              "RelativeDocumentMoniker": "RestCountries.Api\\Services\\CountryService.cs",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\CountryService.cs",
-              "RelativeToolTip": "RestCountries.Api\\Services\\CountryService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwEAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T02:40:35.522Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Country.cs",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Models\\Country.cs",
-              "RelativeDocumentMoniker": "RestCountries.Api\\Models\\Country.cs",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Models\\Country.cs",
-              "RelativeToolTip": "RestCountries.Api\\Models\\Country.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBMAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T02:36:43.852Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "RestCountries.Api\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "RestCountries.Api\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T02:16:54.051Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "RestCountriesControllerTests.cs",
               "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Test\\RestCountriesControllerTests.cs",
               "RelativeDocumentMoniker": "RestCountries.Test\\RestCountriesControllerTests.cs",
@@ -149,30 +196,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T02:15:54.152Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ICountryService.cs",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\ICountryService.cs",
-              "RelativeDocumentMoniker": "RestCountries.Api\\Services\\ICountryService.cs",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\ICountryService.cs",
-              "RelativeToolTip": "RestCountries.Api\\Services\\ICountryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T02:38:50.415Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "WeatherForecast.cs",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\WeatherForecast.cs",
-              "RelativeDocumentMoniker": "RestCountries.Api\\WeatherForecast.cs",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\WeatherForecast.cs",
-              "RelativeToolTip": "RestCountries.Api\\WeatherForecast.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T02:16:17.991Z"
             }
           ]
         }

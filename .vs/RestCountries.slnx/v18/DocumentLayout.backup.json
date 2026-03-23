@@ -50,20 +50,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RestCountriesApiFactory.cs",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Test\\RestCountriesApiFactory.cs",
-              "RelativeDocumentMoniker": "RestCountries.Test\\RestCountriesApiFactory.cs",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Test\\RestCountriesApiFactory.cs",
-              "RelativeToolTip": "RestCountries.Test\\RestCountriesApiFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T00:05:32.935Z"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
@@ -90,6 +78,31 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestCountriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\RestCountriesController.cs",
+              "RelativeDocumentMoniker": "RestCountries.Api\\Controllers\\RestCountriesController.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\RestCountriesController.cs",
+              "RelativeToolTip": "RestCountries.Api\\Controllers\\RestCountriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:22:40.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestCountriesApiFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Test\\RestCountriesApiFactory.cs",
+              "RelativeDocumentMoniker": "RestCountries.Test\\RestCountriesApiFactory.cs",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Test\\RestCountriesApiFactory.cs",
+              "RelativeToolTip": "RestCountries.Test\\RestCountriesApiFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T00:05:32.935Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "CountryService.cs",
               "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Services\\CountryService.cs",
@@ -98,8 +111,7 @@
               "RelativeToolTip": "RestCountries.Api\\Services\\CountryService.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAQwEAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T02:40:35.522Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-09T02:40:35.522Z"
             },
             {
               "$type": "Document",
@@ -112,19 +124,6 @@
               "ViewState": "AgIAAAUAAAAAAAAAAAAQwBMAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T02:36:43.852Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RestCountriesController.cs",
-              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\RestCountriesController.cs",
-              "RelativeDocumentMoniker": "RestCountries.Api\\Controllers\\RestCountriesController.cs",
-              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\RestCountries\\RestCountries.Api\\Controllers\\RestCountriesController.cs",
-              "RelativeToolTip": "RestCountries.Api\\Controllers\\RestCountriesController.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAwwB0AAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T02:22:40.352Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",
